@@ -9,11 +9,11 @@ Pick up security fixes for components used by the API.
 The API is now thread safe.
 
 ## Updated third party library versions:
-  Libxml2 2.15.4
-  Libxslt 1.1.45
-  Zlib 1.3.2
-  Expat 2.8.4
-  Iconv 1.19
+   Libxml2 2.15.4
+   Libxslt 1.1.45
+   Zlib 1.4
+   Expat 2.11.0
+   Iconv 1.19
 
 ## Instructions
 Download the operating system/compiler varient(s) of the API that you need and unzip it into a folder.
